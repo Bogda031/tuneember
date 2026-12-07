@@ -1,0 +1,16 @@
+PackageIdentifier: Bogda.TuneEmber
+PackageVersion: 0.19.0-alpha
+InstallerType: nullsoft
+Scope: machine
+ElevationRequirement: elevatesSelf
+MinimumOSVersion: 10.0.19041.0
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Bogda031/tuneember/releases/download/v0.19.0-alpha/TuneEmber-Setup-v0.19.0-alpha.exe
+  InstallerSha256: F1462CB869E47DDEC30B378636598EF56842B51312F0398C3A918C954F002B2A
+ManifestType: installer
+ManifestVersion: 1.6.0
