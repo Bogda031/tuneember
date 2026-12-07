@@ -100,3 +100,4 @@ footer .row a:hover{color:var(--ink)}
   .rise{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
   .rise.in{opacity:1;transform:none}
 }
+.download .tip{margin:26px 0 0;color:var(--mute);font-size:15px;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap}
