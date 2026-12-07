@@ -1,11 +1,11 @@
 {
   "product": "TuneEmber",
-  "version": "0.19.0-alpha",
-  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.19.0-alpha/TuneEmber-Setup-v0.19.0-alpha.exe",
+  "version": "0.20.0-alpha",
+  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.20.0-alpha/TuneEmber-Setup-v0.20.0-alpha.exe",
   "mirrors": [],
-  "sha256": "f1462cb869e47ddec30b378636598ef56842b51312f0398c3a918c954f002b2a",
-  "size": 72567825,
-  "notes": "New \u0022Support TuneEmber\u0022 button in Settings. TuneEmber stays free; if you enjoy it, you can leave a tip on Ko-fi.",
-  "published": "2026-12-07T17:55:37.9818051+00:00",
+  "sha256": "1c9fc2fbac9afe00aafe07daffed13a6b9d1c127823087e1253405efc681ff9e",
+  "size": 72565259,
+  "notes": "The red X now does what you expect. The first time you click it, TuneEmber asks whether to quit completely or keep running in the background, and remembers your choice. You can change it any time in Settings. Quitting turns TuneEmber off fully and your sound goes back to normal.",
+  "published": "2026-12-07T18:01:34.7368+00:00",
   "critical_below": null
 }
