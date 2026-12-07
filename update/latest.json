@@ -1,11 +1,11 @@
 {
   "product": "TuneEmber",
-  "version": "0.20.0-alpha",
-  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.20.0-alpha/TuneEmber-Setup-v0.20.0-alpha.exe",
+  "version": "0.20.1-alpha",
+  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.20.1-alpha/TuneEmber-Setup-v0.20.1-alpha.exe",
   "mirrors": [],
-  "sha256": "1c9fc2fbac9afe00aafe07daffed13a6b9d1c127823087e1253405efc681ff9e",
-  "size": 72565259,
-  "notes": "The red X now does what you expect. The first time you click it, TuneEmber asks whether to quit completely or keep running in the background, and remembers your choice. You can change it any time in Settings. Quitting turns TuneEmber off fully and your sound goes back to normal.",
-  "published": "2026-12-07T18:01:34.7368+00:00",
+  "sha256": "e602ab3271a63eac7ce1d94105da94ced5af42d1a414eaec97562ea616acf0b2",
+  "size": 72564490,
+  "notes": "The red X now really quits TuneEmber: the window closes and the tray icon goes away. If you would rather keep TuneEmber tuning songs in the background, turn on \u0022Keep running in the background when I close the window\u0022 in Settings; the X then hides it to the tray.",
+  "published": "2026-12-07T20:05:11.6717575+00:00",
   "critical_below": null
 }
