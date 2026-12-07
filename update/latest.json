@@ -1,0 +1,11 @@
+{
+  "product": "TuneEmber",
+  "version": "0.18.0-alpha",
+  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.18.0-alpha/TuneEmber-Setup-v0.18.0-alpha.exe",
+  "mirrors": [],
+  "sha256": "87fce431c94278a49f55c27ca9849a9f6355f8f652765ecbe9a45b453cd5eb93",
+  "size": 72564430,
+  "notes": "TuneEmber now updates itself: new versions download quietly and install with one click.",
+  "published": "2026-12-07T14:42:16.4819875+00:00",
+  "critical_below": null
+}
