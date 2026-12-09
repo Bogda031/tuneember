@@ -1,11 +1,11 @@
 {
   "product": "TuneEmber",
-  "version": "0.21.0-alpha",
-  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.21.0-alpha/TuneEmber-Setup-v0.21.0-alpha.exe",
+  "version": "0.22.0-alpha",
+  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.22.0-alpha/TuneEmber-Setup-v0.22.0-alpha.exe",
   "mirrors": [],
-  "sha256": "b1c70130d9bc5080fa49cd208d9ad3e4d736e9f1c5e5a3f829bf2778b26e971b",
-  "size": 62018520,
-  "notes": "Studio-grade sound engine. The EQ now glides smoothly to each new song\u0027s tuning and follows your sliders without any clicks or crackle. The limiter keeps deep bass clean even on the loudest songs and never lets the sound go over the top between samples. TuneEmber also uses less processor and memory, and does no work at all while the window is hidden or the music is paused.",
-  "published": "2026-12-09T09:55:27.1048797+00:00",
+  "sha256": "f18e8eed75f528442c0dd9ecb401d0dfbe2624cdb8f59ba1d5d1753e3b0e847a",
+  "size": 62038530,
+  "notes": "TuneEmber now remembers every song it has learned, even after an update. When a song you have heard before starts playing, its tuned sound is on from the very first second, with no waiting, and the new version applies its improved tuning to it right away. The memory keeps up to 5,000 songs and quietly forgets the ones you have not played for the longest time.",
+  "published": "2026-12-09T13:43:37.5985158+00:00",
   "critical_below": null
 }
