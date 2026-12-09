@@ -3,9 +3,9 @@
   "version": "0.21.0-alpha",
   "url": "https://github.com/Bogda031/tuneember/releases/download/v0.21.0-alpha/TuneEmber-Setup-v0.21.0-alpha.exe",
   "mirrors": [],
-  "sha256": "a959175270a84e94f4bfba98ca94ee910c5c2697098d2d5324c33f262f8b813a",
-  "size": 62140140,
+  "sha256": "b1c70130d9bc5080fa49cd208d9ad3e4d736e9f1c5e5a3f829bf2778b26e971b",
+  "size": 62018520,
   "notes": "Studio-grade sound engine. The EQ now glides smoothly to each new song\u0027s tuning and follows your sliders without any clicks or crackle. The limiter keeps deep bass clean even on the loudest songs and never lets the sound go over the top between samples. TuneEmber also uses less processor and memory, and does no work at all while the window is hidden or the music is paused.",
-  "published": "2026-12-09T02:00:17.1436715+00:00",
+  "published": "2026-12-09T09:55:27.1048797+00:00",
   "critical_below": null
 }
