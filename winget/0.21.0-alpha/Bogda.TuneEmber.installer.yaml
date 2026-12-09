@@ -11,6 +11,6 @@ UpgradeBehavior: install
 Installers:
 - Architecture: x64
   InstallerUrl: https://github.com/Bogda031/tuneember/releases/download/v0.21.0-alpha/TuneEmber-Setup-v0.21.0-alpha.exe
-  InstallerSha256: CD82A45E2C44A9995F9B59956CB5D161E68F467D99B5D2AE68B8E92E49E060C0
+  InstallerSha256: A959175270A84E94F4BFBA98CA94EE910C5C2697098D2D5324C33F262F8B813A
 ManifestType: installer
 ManifestVersion: 1.6.0
