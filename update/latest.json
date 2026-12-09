@@ -1,11 +1,11 @@
 {
   "product": "TuneEmber",
-  "version": "0.23.0-alpha",
-  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.23.0-alpha/TuneEmber-Setup-v0.23.0-alpha.exe",
+  "version": "0.24.0-alpha",
+  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.24.0-alpha/TuneEmber-Setup-v0.24.0-alpha.exe",
   "mirrors": [],
-  "sha256": "4abe2b5be9ddea55df1a2964cbdfb4342358be0fed368fe6c6b38551c59c336a",
-  "size": 62050473,
-  "notes": "Gaming mode. When you play a game, TuneEmber notices it and gives the game\u0027s sound its own setting made for headphones: quiet sounds like footsteps and reloads come forward, shots hit sharper, and left and right are easier to tell apart. Your music keeps its own tuning at the same time, and Discord and voice chat keep their original sound. Gaming mode turns on by itself and can be switched off in Settings.",
-  "published": "2026-12-09T15:06:54.5276362+00:00",
+  "sha256": "c4cbf322888756d1fc9a94051c2d421a4c9e1c9f80a7bf32eb8e89b8def144ff",
+  "size": 62082416,
+  "notes": "A cleaner, calmer TuneEmber. Settings are now tidy grouped lists with clear icons and a short line under each option. Sound sliders explain what they do, show their values neatly and glide back to the default when you double-click them; a new Reset to defaults button puts everything back in one go. The equalizer shows a 0 dB line and a dB scale, and its bands only move while your own EQ is switched on. The Listen page has a clearer status line, a softer background and more even spacing. Keyboard focus now shows a soft ring.",
+  "published": "2026-12-09T22:26:46.144789+00:00",
   "critical_below": null
 }
