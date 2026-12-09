@@ -1,11 +1,11 @@
 {
   "product": "TuneEmber",
-  "version": "0.24.0-alpha",
-  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.24.0-alpha/TuneEmber-Setup-v0.24.0-alpha.exe",
+  "version": "0.25.0-alpha",
+  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.25.0-alpha/TuneEmber-Setup-v0.25.0-alpha.exe",
   "mirrors": [],
-  "sha256": "c4cbf322888756d1fc9a94051c2d421a4c9e1c9f80a7bf32eb8e89b8def144ff",
-  "size": 62082416,
-  "notes": "A cleaner, calmer TuneEmber. Settings are now tidy grouped lists with clear icons and a short line under each option. Sound sliders explain what they do, show their values neatly and glide back to the default when you double-click them; a new Reset to defaults button puts everything back in one go. The equalizer shows a 0 dB line and a dB scale, and its bands only move while your own EQ is switched on. The Listen page has a clearer status line, a softer background and more even spacing. Keyboard focus now shows a soft ring.",
-  "published": "2026-12-09T22:26:46.144789+00:00",
+  "sha256": "6caa1f91373f4a5e2e7af81b3bbf4958b51129d761b617b4ac6231abb222b0f4",
+  "size": 62106460,
+  "notes": "Sound 3.0. Kick drums hit harder and tighter, and they no longer push the vocal up and down on every beat: the low end and the rest of the mix now each get their own punch. New vocal clarity brings the voice forward in the middle of the stage without making cymbals or reverb brighter, and a de-esser keeps sharp \u0022s\u0022 sounds smooth. It follows the Clarity slider. Gaming mode now picks a sound for each game: shooters get the competitive sound (footsteps and shots up front, rumble no longer lifted with them), story, racing and open-world games get a cinematic sound with bigger impact and clear dialogue. After updating, TuneEmber updates its audio plugin once.",
+  "published": "2026-12-09T22:40:08.0607536+00:00",
   "critical_below": null
 }
