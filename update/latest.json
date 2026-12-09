@@ -1,11 +1,11 @@
 {
   "product": "TuneEmber",
-  "version": "0.22.0-alpha",
-  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.22.0-alpha/TuneEmber-Setup-v0.22.0-alpha.exe",
+  "version": "0.23.0-alpha",
+  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.23.0-alpha/TuneEmber-Setup-v0.23.0-alpha.exe",
   "mirrors": [],
-  "sha256": "f18e8eed75f528442c0dd9ecb401d0dfbe2624cdb8f59ba1d5d1753e3b0e847a",
-  "size": 62038530,
-  "notes": "TuneEmber now remembers every song it has learned, even after an update. When a song you have heard before starts playing, its tuned sound is on from the very first second, with no waiting, and the new version applies its improved tuning to it right away. The memory keeps up to 5,000 songs and quietly forgets the ones you have not played for the longest time.",
-  "published": "2026-12-09T13:43:37.5985158+00:00",
+  "sha256": "4abe2b5be9ddea55df1a2964cbdfb4342358be0fed368fe6c6b38551c59c336a",
+  "size": 62050473,
+  "notes": "Gaming mode. When you play a game, TuneEmber notices it and gives the game\u0027s sound its own setting made for headphones: quiet sounds like footsteps and reloads come forward, shots hit sharper, and left and right are easier to tell apart. Your music keeps its own tuning at the same time, and Discord and voice chat keep their original sound. Gaming mode turns on by itself and can be switched off in Settings.",
+  "published": "2026-12-09T15:06:54.5276362+00:00",
   "critical_below": null
 }
