@@ -1,11 +1,11 @@
 {
   "product": "TuneEmber",
-  "version": "0.26.0-alpha",
-  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.26.0-alpha/TuneEmber-Setup-v0.26.0-alpha.exe",
+  "version": "0.27.0-alpha",
+  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.27.0-alpha/TuneEmber-Setup-v0.27.0-alpha.exe",
   "mirrors": [],
-  "sha256": "f0f25a575b2ee451d25657082f2e178020d14d5b4cf236621902d79d4ff41de4",
-  "size": 62121529,
-  "notes": "Reliability update after a full check of the app. Installing, repairing or removing the audio plugin no longer freezes the window while Windows Audio restarts. Pausing a song no longer makes TuneEmber ask for a repair. Music keeps its tuning after a long pause, even if other apps played sounds meanwhile. Switching headphones or restarting your music app no longer stops TuneEmber from following the music. Skipping quickly through songs no longer mixes up their tuning. The Automatic EQ strength slider now changes the song that is playing right away. The install question waits until the window is open, gaming logs are included in Send feedback, and the How to test guide matches the app. After updating, TuneEmber updates its audio plugin once.",
-  "published": "2026-12-09T23:45:19.4998879+00:00",
+  "sha256": "441f3a532fa74cf70fe65e24efeda32974d589899b5c55d22b47c64db0cf3043",
+  "size": 62197116,
+  "notes": "Sound tuned to your ears. A new three-minute listening check on the Sound page plays soft beeps in each ear through your headphones, then shapes every song around how you hear: tones you hear more softly get a gentle lift, and each ear gets its own fine correction. It works together with the headphone tuning, every song\u0027s own tuning and gaming mode. The beeps are corrected for your headphones\u0027 own sound when they are recognised, stay at a moderate level, and the lift is kept small. You can make it gentler, switch it off or take the check again at any time. After updating, TuneEmber updates its audio plugin once.",
+  "published": "2026-12-10T00:39:40.4236311+00:00",
   "critical_below": null
 }
