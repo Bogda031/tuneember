@@ -1,11 +1,11 @@
 {
   "product": "TuneEmber",
-  "version": "0.28.0-alpha",
-  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.28.0-alpha/TuneEmber-Setup-v0.28.0-alpha.exe",
+  "version": "0.29.0-alpha",
+  "url": "https://github.com/Bogda031/tuneember/releases/download/v0.29.0-alpha/TuneEmber-Setup-v0.29.0-alpha.exe",
   "mirrors": [],
-  "sha256": "79616d794898568e9f6e90417ba1f230a449ec0dcc6b7b7202ca7d7246854e6d",
-  "size": 62482256,
-  "notes": "Tuned to your ears, now personal for every pair of headphones. The hearing check plays eight tones in each ear (with the in-between tones where ears differ most), keeps a separate result for each pair of headphones and lets you pick how strong it should be while your music plays. A new mini player stays on top with the song\u0027s own colours, its progress and smooth animations. A sleep timer fades your music out softly and pauses it, and late-night sound can take over by itself at night. The new Stats page shows what matters: your listening time, streak, top artists, songs on repeat and a few highlights, kept only on your PC and shareable as a picture. Share your sound with a friend as a short code. Handy keyboard shortcuts work from anywhere. Album covers for music videos are found more reliably, Discord shows the artist you are listening to, and Apple Music is heard correctly again. Everything moves more smoothly: pages glide in from the side of the tab you pick, lists and pages scroll smoothly, menus and tips open softly and big numbers count up. If Animation effects are off in Windows, TuneEmber stays still too.",
-  "published": "2026-12-11T10:54:55.8021347+00:00",
+  "sha256": "62e3ebd4951761179bad4806627e1c3cf00ce2b768a1b57b0c628b306ce2e0d4",
+  "size": 62575627,
+  "notes": "TuneEmber now knows what is playing and sounds right for it, by itself. Podcasts, interviews and audiobooks get a clearer voice, and films on Netflix, YouTube or from a video file get clear dialogue and cinema sound. In games you hear better from which side footsteps come. Smart bass steps back when you listen quietly so the voice never drowns. Headphones are recognised more reliably, Bluetooth ones included, and speakers or a screen no longer get a headphone profile. SoundCloud, Deezer and other sites are named, and players like VLC, foobar2000, Winamp, MusicBee, AIMP and PotPlayer work too. TuneEmber can look light or dark (or follow Windows) in five colours or the colours of the album cover, shows the song and a live visualizer on your desktop as a widget, speaks Serbian, German and English, and starts quietly in the tray with Windows.",
+  "published": "2026-12-13T15:06:22.6835761+00:00",
   "critical_below": null
 }
